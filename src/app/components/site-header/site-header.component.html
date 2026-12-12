@@ -1,0 +1,20 @@
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Utkarsh Johari home"><span class="brand-mark">UJ</span><span>utkarsh<span
+        class="muted">.dev</span></span></a>
+  <button class="menu-toggle" type="button" (click)="menuOpen = !menuOpen" [attr.aria-expanded]="menuOpen"
+    aria-label="Toggle navigation">{{ menuOpen ? '✕' : '☰' }}</button>
+  <nav [class.open]="menuOpen" aria-label="Main navigation">
+    <a href="#about" (click)="scrollToSection('about', $event); menuOpen = false">
+      About
+    </a>
+    <a href="#skills" (click)="scrollToSection('skills', $event); menuOpen = false">
+      Skills
+    </a>
+    <a href="#work" (click)="scrollToSection('work', $event); menuOpen = false">
+      Projects
+    </a>
+    <a href="#contact" class="nav-cta" (click)="scrollToSection('contact', $event); menuOpen = false">
+      Let's talk <span>↗</span>
+    </a>
+  </nav>
+</header>
