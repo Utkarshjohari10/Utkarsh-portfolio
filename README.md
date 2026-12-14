@@ -1,80 +1,112 @@
-# Utkarsh Johari — .NET & Angular Full Stack Developer Portfolio
+# Utkarsh Johari | .NET & Angular Developer
 
-A responsive, dark-themed Angular portfolio for a .NET & Angular Full Stack Developer with approximately 2.7 years of professional experience. It highlights Angular/TypeScript frontend work, C#/.NET backend development, REST APIs and SQL.
+Hi! I'm Utkarsh, a Full Stack Developer with around 2.7 years of experience working with Angular, C#, and .NET.
 
-## Before publishing
+I built this portfolio to showcase my skills, projects, and experience as a developer. It is designed with a dark theme and a responsive layout that works across different screen sizes.
 
-Update these placeholders in `src/app/app.component.ts`:
-- `YOUR_EMAIL@example.com`
-- `YOUR-GITHUB-USERNAME`
-- `YOUR-LINKEDIN-USERNAME`
+## About the Project
 
-Review the project cards. They are clearly marked as concept projects; build them and replace the sample descriptions with your own completed work, screenshots, repository links and truthful implementation details before presenting them as delivered client work. Also update the professional summary and skills to reflect the tools and responsibilities you have actually used.
+This portfolio is built using Angular and focuses on presenting my work and technical background in one place.
 
-## Run locally
+Some of the main sections include:
 
-Install Node.js (use an active LTS release), then:
+- **About Me** – A little about my background and experience.
+- **Skills** – Technologies and tools I work with.
+- **Projects** – A collection of projects I've worked on.
+- **Work Process** – How I approach development tasks.
+- **Contact** – Ways to get in touch with me.
+
+## Tech Stack
+
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- JavaScript
+- C#
+- .NET
+- REST APIs
+- SQL
+
+## Project Structure
+
+I have kept the Angular code organized into separate standalone components to make it easier to maintain and update.
+
+```text
+src/
+ └── app/
+     ├── app.component.ts
+     └── components/
+         ├── site-header/
+         ├── hero/
+         ├── about/
+         ├── skills/
+         ├── projects/
+         ├── work-process/
+         ├── contact/
+         └── site-footer/
+```
+
+The `AppComponent` brings all the sections together, while each component handles its own content and layout.
+
+The global styles are maintained separately in `src/styles.css`.
+
+## Run the Project Locally
+
+If you want to run the portfolio on your machine:
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/Utkarshjohari10/Utkarsh-portfolio
+```
+
+2. Open the project folder.
+
+```bash
+cd Utkarsh-portfolio
+```
+
+3. Install the dependencies.
 
 ```bash
 npm install
+```
+
+4. Start the Angular development server.
+
+```bash
 npm start
 ```
 
-Open `http://localhost:4200`.
+5. Open `http://localhost:4200` in your browser.
 
 ## Build
+
+To create a production build, run:
 
 ```bash
 npm run build
 ```
 
-## Publish on GitHub Pages
+The generated files will be available in the `dist/` folder.
 
-1. Create a **public** GitHub repository named `utkarsh-angular-portfolio` (or another name you prefer).
-2. In this folder, run:
+## Deployment
 
-```bash
-git init
-git add .
-git commit -m "Initial Angular portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR-GITHUB-USERNAME/utkarsh-angular-portfolio.git
-git push -u origin main
-```
+I use GitHub Pages to host my portfolio.
 
-3. On GitHub, open **Settings → Pages**.
-4. Under **Build and deployment → Source**, choose **GitHub Actions**.
-5. Open the **Actions** tab and wait for “Deploy full-stack developer portfolio to GitHub Pages” to finish successfully.
-6. Your site will be available at `https://YOUR-GITHUB-USERNAME.github.io/utkarsh-angular-portfolio/`.
+To publish it:
 
-Every push to `main` will trigger another deployment.
+1. Push the latest changes to GitHub.
+2. Open the repository's **Settings**.
+3. Go to **Pages**.
+4. Select **GitHub Actions** as the build and deployment source.
+5. Run the deployment workflow and wait for it to complete.
 
+Once deployed, the portfolio will be accessible through its GitHub Pages URL.
 
-## Angular component structure
+---
 
-The page is split into focused standalone components. `AppComponent` is the main shell and composes each child component in page order.
+Thanks for checking out my portfolio!
 
-```text
-src/app/
-  app.component.ts                 # Main component / page composition
-  components/
-    site-header/site-header.component.ts + .html
-    hero/hero.component.ts + .html
-    about/about.component.ts + .html
-    skills/skills.component.ts + .html
-    projects/projects.component.ts + .html
-    work-process/work-process.component.ts + .html
-    contact/contact.component.ts + .html
-    site-footer/site-footer.component.ts + .html
-```
-
-Global responsive styling remains in `src/styles.css`.
-
-Run locally:
-
-```bash
-npm install
-npm start
-```
-
-Then open http://localhost:4200.
+If you have any feedback, suggestions, or opportunities to work together, feel free to connect with me.
